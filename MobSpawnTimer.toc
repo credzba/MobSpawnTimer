@@ -1,0 +1,11 @@
+## Interface: 70305
+## Title: MobSpawnTimer
+## Notes: Tracks Draenor world boss respawns
+## Author: Felix
+## Version: 1.0
+## SavedVariables: MobSpawnTimerDB
+
+# Copyright (c) 2025 Felix Laura
+# See the LICENSE file for the full BSD 3-Clause license text.
+
+MobSpawnTimer.lua
